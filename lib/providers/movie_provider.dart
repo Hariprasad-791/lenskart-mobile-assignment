@@ -19,16 +19,15 @@ class MovieProvider extends ChangeNotifier {
     await fetchPopular();
   }
 
-  Future<void> fetchPopular() async {
-    loading = true; error = null; notifyListeners();
-    try {
-      movies = await _service.fetchPopular();
-    } catch (e) {
-      error = e.toString();
-    } finally {
-      loading = false; notifyListeners();
-    }
-  }
+Future<void> fetchPopular() async {
+  loading = true;
+  notifyListeners();
+
+  movies = await _service.fetchPopular(); // mock data
+
+  loading = false;
+  notifyListeners();
+}
 
   Future<List<Movie>> search(String q) => _service.searchMovies(q);
 

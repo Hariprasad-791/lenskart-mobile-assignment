@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'movies_screen.dart';
 import 'favorites_screen.dart';
 import 'watchlist_screen.dart';
 import 'package:provider/provider.dart';
 import '../providers/movie_provider.dart';
+import 'movies_screen.dart';
 
 class HomeScreen extends StatefulWidget { @override _HomeScreenState createState() => _HomeScreenState(); }
 class _HomeScreenState extends State<HomeScreen> {
